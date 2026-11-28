@@ -1,9 +1,9 @@
 /* Puedes cambiar estos colores por los tuyos */
 :root {
-  --principal: #0f766e;
-  --acento: #f59e0b;
-  --fondo: #f7f6f2;
-  --texto: #22272e;
+  --principal: #17324D;
+  --acento: #00B8A9;
+  --fondo: #F4F7FB;
+  --texto: #22272E;
 }
 
 * { box-sizing: border-box; }
